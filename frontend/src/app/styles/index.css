@@ -1,0 +1,84 @@
+/* src/app/styles/index.css */
+
+/* === Fuentes === */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* === Tailwind Base === */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* === Variables Globales === */
+:root {
+  --color-bg-main: #F4F6F8;      /* Fondo general claro */
+  --color-bg-dark: #343A40;      /* Gris oscuro para header/sidebar */
+  --color-text-main: #343A40;    /* Texto principal */
+  --color-text-light: #F4F6F8;   /* Texto sobre fondo oscuro */
+  --color-primary: #2979FF;      /* Botones principales */
+  --color-success: #38C172;      /* Éxito */
+  --color-warning: #FFC107;      /* Advertencias */
+  --color-danger: #E3342F;       /* Errores */
+}
+
+/* === Estilos base === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* === Animaciones personalizadas === */
+@keyframes bounce-slow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 3s ease-in-out infinite;
+}
+
+/* === Transiciones suaves === */
+.transition-all {
+  transition: all 0.3s ease;
+}
+
+/* === Utilidades responsive === */
+@media (max-width: 640px) {
+  .mobile-padding {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* === Scrollbar personalizado === */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
